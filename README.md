@@ -1,2 +1,1 @@
-# latihan
-latihan sematkan appscript pada github
+[![Live Demo](https://img.shields.io/badge/Demo-Live_Website-blue?style=for-the-badge)]([URL_EXEC_ANDA_DI_SINI](https://script.google.com/macros/s/AKfycbzPnzGKB-YUDDCU7Q4lwWNdDrmViUntLUvr7y2jLZ5TVgMWD5x11L9m7Z3EuAdc2rCH/exec))
